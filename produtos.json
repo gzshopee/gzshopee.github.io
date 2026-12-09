@@ -1,5 +1,14 @@
 [
  {
+  "numero": 3,
+  "nome": "BB Cream Base e Corretivo com Esponja Cogumelo",
+  "categoria": "Beleza",
+  "preco": 31.99,
+  "preco_original": 49.77,
+  "foto_url": "https://down-zl-br.img.susercontent.com/sg-11134201-822yk-mo94qpmn0j5y3a.webp",
+  "link_afiliado": "https://s.shopee.com.br/30qD3gPKYw"
+ },
+ {
   "numero": 2,
   "nome": "Porta Frios Duplo Hermético com Fundo Removível",
   "categoria": "Casa e Decoração",
