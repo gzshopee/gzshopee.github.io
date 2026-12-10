@@ -1,5 +1,14 @@
 [
  {
+  "numero": 5,
+  "nome": "Camisa Polo Poliamida Premium com Tecido Gelado",
+  "categoria": "Moda Masculina",
+  "preco": 39.89,
+  "preco_original": 147.68,
+  "foto_url": "https://down-tx-br.img.susercontent.com/br-11134207-820mf-mrq0gq29d9tz73.webp",
+  "link_afiliado": "https://s.shopee.com.br/8fUb00VYBR"
+ },
+ {
   "numero": 4,
   "nome": "Vestido Midi Regata com Fenda Lateral Canelado",
   "categoria": "Moda Feminina",
