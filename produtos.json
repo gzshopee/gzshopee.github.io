@@ -1,5 +1,14 @@
 [
  {
+  "numero": 6,
+  "nome": "Tênis Feminino Esportivo Leve e Macio Academia Corrida",
+  "categoria": "Fitness",
+  "preco": 29.0,
+  "preco_original": 50.0,
+  "foto_url": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-m5tyxgjeaxz9d5.webp",
+  "link_afiliado": "https://s.shopee.com.br/gSJr0DldV"
+ },
+ {
   "numero": 5,
   "nome": "Camisa Polo Poliamida Premium com Tecido Gelado",
   "categoria": "Moda Masculina",
